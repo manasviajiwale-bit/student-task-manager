@@ -1,106 +1,77 @@
 # 📚 Student Task Manager
 
-![React](https://img.shields.io/badge/React-19-blue?logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-Express-green?logo=node.js)
-![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green?logo=mongodb)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
 ![JWT](https://img.shields.io/badge/Auth-JWT-orange)
-![Vercel](https://img.shields.io/badge/Frontend-Vercel-black?logo=vercel)
-![Render](https://img.shields.io/badge/Backend-Render-blueviolet)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+![Render](https://img.shields.io/badge/Backend-Render-46E3B7)
+![Vercel](https://img.shields.io/badge/Frontend-Vercel-000000?logo=vercel&logoColor=white)
 
-A full-stack MERN application that helps students organize, track, and manage their daily tasks efficiently.
+A modern **Full Stack MERN Student Task Manager** built using **React, Node.js, Express.js and MongoDB Atlas**.
 
-The application provides secure user authentication, task management, dashboard analytics, and profile management while following a clean and scalable architecture.
+The application allows students to securely manage their daily tasks with authentication, dashboard analytics, task filtering, profile management and responsive UI.
 
 ---
 
 # 🚀 Live Demo
 
-## Frontend
+### Frontend
 
-https://student-task-manager-two-red.vercel.app
+**https://student-task-manager-two-red.vercel.app**
 
-## Backend
+### Backend API
 
-https://student-task-manager-backend-pnq9.onrender.com
+**https://student-task-manager-backend-pnq9.onrender.com**
+
+---
+
+# 📖 Project Description
+
+Student Task Manager is a productivity application developed using the MERN stack. It enables students to organize and manage academic or personal tasks securely through a modern web interface.
+
+Every authenticated user has their own isolated task collection, ensuring complete data privacy. The application includes JWT-based authentication, dashboard analytics, task filtering, CRUD operations and profile management.
 
 ---
 
 # ✨ Features
 
-## Authentication
-
-- User Registration
-- User Login
-- JWT Authentication
-- Protected Routes
-- Session Persistence
-- Logout
-
----
-
-## Task Management
-
-- Create Tasks
-- Edit Tasks
-- Delete Tasks
-- Mark Tasks Complete
-- Task Priorities
-- Due Dates
-- Search Tasks
-- Filter Tasks
+| Feature | Status |
+|----------|--------|
+| User Registration | ✅ |
+| User Login | ✅ |
+| JWT Authentication | ✅ |
+| Protected Routes | ✅ |
+| Multi-user Task Ownership | ✅ |
+| Create Task | ✅ |
+| Update Task | ✅ |
+| Delete Task | ✅ |
+| Complete Task | ✅ |
+| Task Search | ✅ |
+| Task Filtering | ✅ |
+| Dashboard Analytics | ✅ |
+| Profile Page | ✅ |
+| Responsive Design | ✅ |
 
 ---
 
-## Dashboard
+# 🛠 Tech Stack
 
-- Total Tasks
-- Pending Tasks
-- Completed Tasks
-- Dashboard Statistics
-- Task Charts
-- Upcoming Tasks
-
----
-
-## User Profile
-
-- Profile Information
-- Personalized Dashboard
-- Multi-user Support
+| Category | Technology |
+|----------|------------|
+| Frontend | React.js, Vite, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas |
+| Authentication | JWT, bcrypt |
+| API | REST API |
+| Deployment | Vercel, Render |
+| Version Control | Git & GitHub |
 
 ---
 
-# 🛠️ Technology Stack
+# 📂 Folder Structure
 
-## Frontend
-
-- React.js
-- Vite
-- Axios
-- React Router
-- Tailwind CSS
-
-## Backend
-
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JWT
-- bcrypt
-
-## Deployment
-
-- Vercel
-- Render
-- MongoDB Atlas
-
----
-
-## 📂 Folder Structure
-
-```
+```text
 student-task-manager/
 │
 ├── backend/
@@ -108,18 +79,19 @@ student-task-manager/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
-│   ├── .env
+│   ├── tests/
 │   ├── package.json
 │   └── server.js
 │
 ├── frontend/
 │   ├── public/
 │   ├── src/
-│   │   ├── api/
-│   │   ├── assets/
 │   │   ├── components/
 │   │   ├── context/
+│   │   ├── hooks/
+│   │   ├── layouts/
 │   │   ├── pages/
+│   │   ├── services/
 │   │   ├── App.jsx
 │   │   └── main.jsx
 │   │
@@ -128,12 +100,98 @@ student-task-manager/
 │
 ├── screenshots/
 ├── README.md
+├── CODEZERO.md
 └── .gitignore
 ```
 
 ---
 
-# ⚙️ Installation
+# 🔐 Authentication
+
+The application uses **JWT (JSON Web Tokens)** for authentication.
+
+Features include:
+
+- Secure user registration
+- Secure login
+- Password hashing using bcrypt
+- Protected API routes
+- Persistent login sessions
+- Logout functionality
+
+---
+
+# 📋 Task Management
+
+Each authenticated user has a separate task workspace.
+
+Supported operations include:
+
+- Create Tasks
+- Update Tasks
+- Delete Tasks
+- Mark Tasks as Completed
+- Set Due Dates
+- Set Priority
+- Search Tasks
+- Filter by Status
+- Filter by Priority
+
+---
+
+# 📊 Dashboard
+
+The dashboard provides:
+
+- Total Tasks
+- Completed Tasks
+- Pending Tasks
+- Completion Statistics
+- Task Charts
+- Upcoming Tasks
+- Quick Summary
+
+---
+
+# 👤 User Profile
+
+The profile section allows users to:
+
+- View account information
+- View profile details
+- View task statistics
+- Manage personal profile information
+
+---
+
+# 🌐 REST API
+
+### Authentication
+
+```
+POST /api/auth/register
+POST /api/auth/login
+```
+
+### Tasks
+
+```
+GET    /api/tasks
+POST   /api/tasks
+PUT    /api/tasks/:id
+DELETE /api/tasks/:id
+```
+
+### User
+
+```
+GET /api/users/profile
+PUT /api/users/profile
+```
+
+---
+
+# ⚙ Installation
 
 ## Clone Repository
 
@@ -141,262 +199,211 @@ student-task-manager/
 git clone https://github.com/manasviajiwale-bit/student-task-manager.git
 ```
 
-```
+```bash
 cd student-task-manager
 ```
 
 ---
 
-## Backend
+## Backend Setup
 
-```
+```bash
 cd backend
 npm install
 ```
 
-Create a `.env` file
+Create a `.env` file inside the backend folder:
 
-```
+```env
 PORT=5000
 
 MONGO_URI=YOUR_MONGODB_CONNECTION_STRING
 
-JWT_SECRET=YOUR_SECRET
+JWT_SECRET=YOUR_SECRET_KEY
 
 JWT_EXPIRES_IN=7d
 ```
 
-Start backend
+Run the backend:
 
-```
+```bash
 npm start
 ```
 
 ---
 
-## Frontend
+## Frontend Setup
 
-```
+```bash
 cd frontend
 npm install
 ```
 
-Create
+Create a `.env` file:
 
-```
-.env
-```
-
-```
+```env
 VITE_API_URL=http://localhost:5000/api
 ```
 
-Run
+Run the frontend:
 
-```
+```bash
 npm run dev
 ```
 
 ---
 
-# 🌐 Deployment
+# 🚀 Deployment
 
-## Frontend
-
-Vercel
-
-## Backend
-
-Render
-
-## Database
-
-MongoDB Atlas
+| Service | Platform |
+|----------|----------|
+| Frontend | Vercel |
+| Backend | Render |
+| Database | MongoDB Atlas |
 
 ---
 
 # 📷 Screenshots
 
-## 📸 Screenshots
-
-### Login Page
+## Login
 
 ![Login](./screenshots/Login.png.png)
 
 ---
 
-### Register Page
+## Register
 
 ![Register](./screenshots/Register.png.png)
 
 ---
 
-### Dashboard
+## Dashboard
 
 ![Dashboard](./screenshots/Dashboard.png.png)
 
 ---
 
-### Create Task
+## Create Task
 
 ![Create Task](./screenshots/Create_task.png.png)
 
 ---
 
-### Task Management
+## Task Management
 
 ![Task Management](./screenshots/Task_management.png.png)
 
 ---
 
-### Task Filter
+## Task Filter
 
 ![Task Filter](./screenshots/Task_filter.png.png)
 
 ---
 
-### Task Status Filter
+## Task Status Filter
 
 ![Task Status Filter](./screenshots/Task_status_filter.png.png)
 
 ---
 
-### Profile
+## Profile
 
 ![Profile](./screenshots/Profile.png.png)
-
-Example:
-
-- Login Page
-- Register Page
-- Dashboard
-- Task Management
-- Charts
-- Profile Page
-
----
-
-# 🤖 AI Development Experience (Code0)
-
-During development I used the Code0 VS Code Extension as an AI development assistant.
-
-The generated code was reviewed, tested and modified wherever necessary before integrating it into the project.
-
-## 🤖 Code0 Usage
-
-The following activities were completed with the help of Code0 during development:
-
-1. Generated the initial backend project structure and Express server setup.
-
-2. Assisted in creating authentication APIs using JWT and MongoDB.
-
-3. Helped implement CRUD operations for task management.
-
-4. Assisted in debugging deployment issues on Render and Vercel.
-
-5. Helped improve API integration and frontend error handling.
-
----
-
-## Code0 Tasks
-
-### 1. JWT Authentication
-
-Used Code0 to generate authentication routes and JWT implementation.
-
-Verified:
-- Token generation
-- Password hashing
-- Login flow
-
-Outcome:
-Successfully implemented secure authentication.
-
----
-
-### 2. Task CRUD APIs
-
-Used Code0 to create CRUD endpoints.
-
-Verified:
-- API responses
-- MongoDB operations
-- Error handling
-
-Outcome:
-Implemented complete task management.
-
----
-
-### 3. Dashboard Components
-
-Used Code0 to scaffold dashboard UI.
-
-Verified:
-- React state
-- API integration
-- Component rendering
-
-Outcome:
-Interactive dashboard created successfully.
-
----
-
-### 4. Database Integration
-
-Used Code0 for MongoDB schema and Mongoose integration.
-
-Verified:
-- Data validation
-- CRUD operations
-- Model relationships
-
-Outcome:
-Stable backend with Atlas deployment.
-
----
-
-### 5. Debugging
-
-Used Code0 to identify routing and deployment issues.
-
-Verified:
-- Backend logs
-- API responses
-- Deployment configuration
-
-Outcome:
-Successfully deployed on Render and Vercel.
 
 ---
 
 # 🧪 Testing
 
-Tested:
+The following workflows were tested:
 
 - User Registration
 - User Login
 - JWT Authentication
-- Create Task
-- Update Task
-- Delete Task
-- Complete Task
-- Dashboard Statistics
 - Protected Routes
+- Create Task
+- Edit Task
+- Delete Task
+- Task Completion
+- Dashboard Statistics
+- Profile Access
+- API Integration
+- MongoDB Operations
 
 ---
 
-## ⚠ Known Limitations
+# 🤖 AI Development Experience
 
-- No password reset functionality.
-- No email verification after registration.
-- Free Render instances may take a few seconds to wake up after inactivity.
-- No task sharing or collaboration between users.
+This project was developed with assistance from the **Code0 VS Code Extension** as an AI-assisted development tool.
+
+Code0 was used for planning, reviewing architecture, backend implementation guidance, debugging deployment issues and improving documentation.
+
+All generated suggestions were manually reviewed, tested and verified before integration.
+
+For detailed information, see:
+
+➡️ **CODEZERO.md**
+
+---
+
+# 💡 Code0 Usage Summary
+
+During development, Code0 assisted with:
+
+- Project architecture planning
+- Backend authentication implementation
+- REST API review
+- MongoDB Atlas integration
+- Deployment troubleshooting
+- Frontend API integration
+- Documentation improvements
+
+---
+
+# ⚠ Known Limitations
+
+- Password reset functionality is not implemented.
+- Email verification is not implemented.
+- No real-time notifications.
 - Profile image upload is not supported.
+- Free Render instances may take a few seconds to wake up after inactivity.
 
 ---
 
-# 👨‍💻 Author
+# 🚀 Future Improvements
 
-Manasvi Ajiwale
- 
+Potential future enhancements include:
+
+- Email Verification
+- Password Reset
+- Calendar View
+- Push Notifications
+- Task Sharing
+- Google Authentication
+- File Attachments
+- Drag & Drop Task Management
+- Dark Mode Enhancements
+
+---
+
+# 👨‍💻 Developer
+
+**Manasvi Ajiwale**
+
+Software Developer | MERN Stack Developer
+
+GitHub:
+
+https://github.com/manasviajiwale-bit
+
+---
+
+# 📄 Repository
+
+GitHub Repository:
+
+https://github.com/manasviajiwale-bit/student-task-manager
+
+---
+
+## ⭐ If you like this project, consider giving it a star on GitHub.
